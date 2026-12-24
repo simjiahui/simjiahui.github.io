@@ -4,6 +4,8 @@ description: "Performing Vidinsko at an alumnus’s dance party, after five mont
 date: 2026-09-13
 category: Life & Other Things
 tags: [folk dance]
+cover: /images/vidinsko-dance-2026.jpg
+coverAlt: "Nine dancers in embroidered Bulgarian costumes, with their faces blurred"
 sample: false
 draft: false
 ---
