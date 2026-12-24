@@ -1,5 +1,13 @@
 {
-  "education": [],
+  "education": [
+    {
+      "title": "PhD in Mathematics",
+      "institution": "Tohoku University",
+      "start": "Fall 2025",
+      "end": "September 2028 (expected)",
+      "description": "Supervisor: Hiroyasu Ando"
+    }
+  ],
   "experience": [],
   "publications": [
     {

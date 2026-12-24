@@ -1,7 +1,7 @@
 {
   "_editing": "Edit the wording below. See CONTENT_GUIDE.md for line breaks, italics, and {placeholders}. Keep keys unchanged.",
   "shared": {
-    "biography": "I am a 2nd year PhD student in mathematics at Tohoku University. My research interests span dynamical systems, reservoir computing, machine learning, network topology, synchronization, causality and time-series forecasting.",
+    "biography": "I’m a PhD student in mathematics at Tohoku University, and almost everything I work on is applied. (My first name is Jia Hui, and my surname is Sim.) I’m supervised by Hiroyasu Ando and belong to the Ando Lab at the Advanced Institute for Materials Research (AIMR), and I’m affiliated with the Mathematical Institute.\n\nI’m interested in reservoir computing, synchronization, and causality. Reservoir computing passes a changing signal through a fixed network and trains only the final step. I recently finished a paper on one of its simplest forms, the simple cycle reservoir, where the units are joined in a single ring.",
     "siteDescription": "A personal observatory for dynamical systems, learning, and the patterns that connect them.",
     "headingPunctuation": ".",
     "portraitAlt": "Portrait of Jia Hui",
@@ -98,7 +98,7 @@
     "greeting": "Hello, I’m",
     "namePlaceholder": "Jia Hui",
     "journeyHeading": "My research journey",
-    "journeyParagraph": "My work connects nonlinear dynamical systems, network structure, and data-driven methods. This space will grow with verified milestones, collaborations, and the questions that led from one idea to the next.",
+    "journeyParagraph": "I’m here because I love math. It’s interesting, and it’s fun.\n\nI completed my bachelor’s degree in mathematics at Universiti Sains Malaysia with first-class honours, then came to Tohoku University for my master’s on a MEXT scholarship. I stayed for my PhD, which I started in fall 2025 and expect to finish in September 2028. It is supported by the university’s LEAP Program (formerly AGS RISE).\n\nAlong the way, I worked with the Fujitsu team in G-RIPS Sendai 2025, a program where students tackle mathematical problems from industry. I’ve given talks at the symposium *Approaching the World through the Lens of Causality* and on machine-learning networks inspired by the Kuramoto model of synchronization. In February 2027, I’ll present a poster on simple cycle reservoirs in the student track at AAAI-27 in Montréal.",
     "educationHeading": "Academic background",
     "educationEmpty": "Education history and dates have not been supplied. Add verified entries to the shared academic data to display them here and in the CV.",
     "experienceHeading": "Research & professional experience",
@@ -114,7 +114,7 @@
     "contact": {
       "eyebrow": "Keep in touch",
       "heading": "Open to a conversation",
-      "paragraph": "Research questions, shared interests, or a thoughtful hello.",
+      "paragraph": "I’m open to research collaborations and internship offers. If something here interests you, I’d love to hear from you.",
       "cvLink": "Curriculum vitae",
       "missingEmail": "An email address has not been supplied yet. The GitHub profile is available above."
     }
