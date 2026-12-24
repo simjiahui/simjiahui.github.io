@@ -14,7 +14,7 @@ In October, I went back home to Malaysia for two weeks. The main purpose was act
 
 I missed my family and my dog soooo much. When I’m in Japan, I survive on daily video calls, so it was really nice to finally be with them in person. Just look at this face!
 
-![My small, fluffy brown and white dog looking up at me with its paws on my lap](/images/dog-malaysia-2026.jpg)
+![My small, fluffy brown and white dog tilting its head and looking up at me](/images/dog-malaysia-2026.jpg)
 
 I even missed the weather. Malaysia is hot and humid, but I’m used to it, and I much prefer it to chilly Sendai winters.
 
