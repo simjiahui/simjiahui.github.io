@@ -18,7 +18,7 @@ The photo above is from the first one, a dance from northern Bulgaria. It’s an
 
 ## A Ukrainian dance
 
-The other one was a Ukrainian dance with lots of ballet elements, like spotting and pirouettes. I did ballet as a child, so I’m glad my instincts are still here lol.
+The other one was a Ukrainian dance with lots of ballet elements, like spotting and pirouettes. I did ballet as a child, so I’m glad my instincts are still here, haha.
 
 ![Four dancers holding out their bright pink skirts, wearing white blouses with colourful embroidery, with their faces blurred](/images/folk-dance-party-2026-ukrainian.jpg)
 
