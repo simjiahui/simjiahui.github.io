@@ -1337,6 +1337,10 @@ content:
                 label: Demo
                 type: string
                 required: true
+              - name: app
+                label: App
+                type: string
+                required: true
               - name: publication
                 label: Publication
                 type: string

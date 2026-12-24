@@ -21,6 +21,27 @@
     "placeholder": false
   },
   {
+    "id": "folk-dance-synchronization-lab",
+    "title": "Folk Dance Synchronization Lab",
+    "description": "I love folk dancing and I study synchronization, so I put the two together! In this interactive app, simulated dancers are pulled into step by touch, sight, and music. You can change the formation and rhythm and see what happens. In my simulations, dancers in a closed circle usually synchronized better than those in an open line when each link was equally strong. It’s a mathematical model, not a study of real dancers.",
+    "technologies": [
+      "Synchronization",
+      "Kuramoto model",
+      "Networks",
+      "Python"
+    ],
+    "repository": "https://github.com/simjiahui/folk-dance-synchronization-lab",
+    "demo": "https://folk-dance-synchronization-lab.streamlit.app/",
+    "image": "/images/folk-dance-sync-lab.png",
+    "publication": "",
+    "themes": [
+      "dynamics",
+      "networks"
+    ],
+    "featured": true,
+    "placeholder": false
+  },
+  {
     "id": "kuramoto-esn",
     "title": "KuramotoESN",
     "description": "My master’s thesis. I combined an echo state network, a common type of reservoir computer, with the Kuramoto model of synchronization. Mixing in a small amount of synchronization improved forecasts on three of the four datasets I tested.",

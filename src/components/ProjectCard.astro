@@ -13,6 +13,7 @@ const publication = academic.publications.find(
   (pub) => pub.id === p.publication,
 );
 const copy = siteContent.projects.card;
+const isApp = /^https:\/\/[^/]+\.streamlit\.app(\/|$)/.test(p.demo);
 ---
 
 <article class="project-card">
@@ -55,7 +56,7 @@ const copy = siteContent.projects.card;
       }{
         p.demo && (
           <a href={p.demo}>
-            <RichText text={copy.demo} />{" "}
+            <RichText text={isApp ? copy.app : copy.demo} />{" "}
             <span class="arrow-icon" aria-hidden="true" />
           </a>
         )

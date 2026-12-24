@@ -258,7 +258,7 @@ Use **Featured GitHub projects** in Pages CMS. For manual edits, edit the `proje
 - `image`: uploaded cover path, or keep an included illustration.
 - `technologies`: a list of plain text labels.
 - `repository`: a public repository URL of the form `https://github.com/owner/repository`, or `""`.
-- `demo`: an actual public demo URL, or `""`.
+- `demo`: an actual public demo URL, or `""`. A Streamlit app link is labelled “Try the app”; any other link is labelled “Read more”.
 - `publication`: a matching academic record `id`, or `""`.
 - `themes`: relevant theme IDs, as above.
 - `featured`: whether it also appears on the homepage.

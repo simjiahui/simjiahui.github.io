@@ -252,6 +252,7 @@
       "technologiesLabel": "Topics",
       "repository": "Repository",
       "demo": "Read more",
+      "app": "Try the app",
       "publication": "Related talk or poster",
       "publicRepository": "Public repository",
       "stars": "{count} stars"

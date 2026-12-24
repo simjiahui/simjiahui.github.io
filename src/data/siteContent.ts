@@ -229,6 +229,7 @@ const contentShape = z.strictObject({
       technologiesLabel: z.string(),
       repository: z.string(),
       demo: z.string(),
+      app: z.string(),
       publication: z.string(),
       publicRepository: z.string(),
       stars: z.string(),
