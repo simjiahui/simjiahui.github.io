@@ -4,6 +4,8 @@ description: "Family, my dog, warm weather, and so much Ipoh food."
 date: 2026-10-31
 category: Life & Other Things
 tags: [Malaysia, Ipoh, food]
+cover: /images/dog-malaysia-2026.jpg
+coverAlt: "My small, fluffy brown and white dog tilting its head and looking up at me"
 sample: false
 draft: false
 ---

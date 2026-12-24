@@ -15,6 +15,9 @@ interface Props {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const copy = siteContent.journal.article;
+// A cover that is also a picture in the post is only the Journal page preview.
+const showCover =
+  post.data.cover && !post.body?.includes(`](${post.data.cover})`);
 ---
 
 <Layout title={post.data.title} description={post.data.description} article>
@@ -43,7 +46,7 @@ const copy = siteContent.journal.article;
         {post.data.tags.map((tag) => <li>{tag}</li>)}
       </ul>
     </header>{
-      post.data.cover && (
+      showCover && (
         <figure class="article-cover container">
           <img
             src={post.data.cover}
