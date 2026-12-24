@@ -58,6 +58,26 @@
       "bibtex": ""
     },
     {
+      "id": "g-rips-2026-midterm",
+      "type": "talk",
+      "title": "Our Fujitsu team project at G-RIPS Sendai 2025",
+      "authors": [
+        "Sim Jia Hui"
+      ],
+      "venue": "Short talk and panel discussion, G-RIPS Sendai 2026 mid-term presentation, Tohoku University",
+      "date": "2026-07-10",
+      "status": "Presented",
+      "placeholder": false,
+      "featured": false,
+      "themes": [],
+      "doi": "",
+      "arxiv": "",
+      "pdf": "",
+      "code": "",
+      "slides": "",
+      "bibtex": ""
+    },
+    {
       "id": "causality-symposium-2026",
       "type": "talk",
       "title": "Discoverability with modern AI",
