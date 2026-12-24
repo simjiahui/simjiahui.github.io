@@ -3,24 +3,71 @@
     {
       "title": "PhD in Mathematics",
       "institution": "Tohoku University",
-      "start": "Fall 2025",
+      "start": "October 2025",
       "end": "September 2028 (expected)",
-      "description": "Supervisor: Hiroyasu Ando"
+      "description": "Supervisor: Hiroyasu Ando. Supported by the TU-AGS LEAP Program (formerly AGS RISE)."
+    },
+    {
+      "title": "Master of Science in Mathematics",
+      "institution": "Tohoku University",
+      "start": "October 2023",
+      "end": "September 2025",
+      "description": "MEXT scholarship. Thesis: Kuramoto Model-Inspired Oscillatory-Driven Hybrid Networks."
+    },
+    {
+      "title": "Bachelor’s degree in Mathematics",
+      "institution": "Universiti Sains Malaysia",
+      "start": "October 2019",
+      "end": "September 2023",
+      "description": "First-class honours."
     }
   ],
-  "experience": [],
+  "experience": [
+    {
+      "title": "G-RIPS Sendai 2025, Fujitsu team",
+      "institution": "Tohoku University and Fujitsu Limited",
+      "start": "June 2025",
+      "end": "August 2025",
+      "description": "International team project on checking how reliable causal discovery results are."
+    }
+  ],
   "publications": [
     {
-      "id": "sample-publication",
-      "type": "preprint",
-      "title": "Your publication title will appear here",
-      "authors": ["Your name", "Co-author placeholder"],
-      "venue": "Venue to be added",
-      "date": "2026-01-01",
-      "status": "Placeholder — replace with verified metadata",
-      "placeholder": true,
+      "id": "causality-symposium-2026",
+      "type": "talk",
+      "title": "Discoverability with modern AI",
+      "authors": [
+        "Sim Jia Hui"
+      ],
+      "venue": "Symposium: Approaching the World through the Lens of Causality, Tohoku University",
+      "date": "2026-02-18",
+      "status": "Presented",
+      "placeholder": false,
       "featured": true,
-      "themes": ["reservoir"],
+      "themes": [],
+      "doi": "",
+      "arxiv": "",
+      "pdf": "",
+      "code": "",
+      "slides": "",
+      "bibtex": ""
+    },
+    {
+      "id": "karatsu-2025",
+      "type": "talk",
+      "title": "Machine learning based on synchronization using the Kuramoto model",
+      "authors": [
+        "Sim Jia Hui"
+      ],
+      "venue": "2nd annual conference on oscillation and synchronization, Karatsu, Japan (in Japanese; title translated)",
+      "date": "2025-11-15",
+      "status": "Presented",
+      "placeholder": false,
+      "featured": true,
+      "themes": [
+        "dynamics",
+        "reservoir"
+      ],
       "doi": "",
       "arxiv": "",
       "pdf": "",

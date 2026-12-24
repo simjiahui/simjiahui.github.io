@@ -1,13 +1,34 @@
 {
   "projects": [
     {
-      "id": "sample-reservoir",
-      "title": "A space for your next research project",
-      "description": "Sample project layout. Add a curated repository, a short research question, and a reproducible example here.",
+      "id": "simple-cycle-reservoirs",
+      "title": "Simple cycle reservoirs",
+      "description": "A simple cycle reservoir joins its units in a single ring, which makes it cheaper to run than a random network. This project looks at when that simple design is good enough for a forecasting task, and how large the ring needs to be.",
       "technologies": [
-        "Python",
         "Reservoir computing",
-        "Time series"
+        "Time series",
+        "Model selection"
+      ],
+      "repository": "",
+      "demo": "",
+      "image": "/images/orbits.svg",
+      "publication": "",
+      "themes": [
+        "reservoir",
+        "forecasting",
+        "networks"
+      ],
+      "featured": true,
+      "placeholder": false
+    },
+    {
+      "id": "kuramoto-esn",
+      "title": "KuramotoESN",
+      "description": "My master’s thesis. I combined an echo state network, a common type of reservoir computer, with the Kuramoto model of synchronization. Mixing in a small amount of synchronization improved forecasts on three of the four datasets I tested.",
+      "technologies": [
+        "Reservoir computing",
+        "Kuramoto model",
+        "Synchronization"
       ],
       "repository": "",
       "demo": "",
@@ -15,10 +36,28 @@
       "publication": "",
       "themes": [
         "reservoir",
+        "dynamics",
         "forecasting"
       ],
       "featured": true,
-      "placeholder": true
+      "placeholder": false
+    },
+    {
+      "id": "g-rips-fujitsu",
+      "title": "How far can we trust causal discovery?",
+      "description": "A team project with Fujitsu at G-RIPS Sendai 2025. Causal discovery tools suggest what causes what in a dataset, but only under certain assumptions. We tested what happens when those assumptions fail and built a score for how reliable a result is. I worked on generating test data, the data pipeline, and the accuracy metric.",
+      "technologies": [
+        "Causal discovery",
+        "Python",
+        "DirectLiNGAM"
+      ],
+      "repository": "",
+      "demo": "",
+      "image": "/images/waves.svg",
+      "publication": "",
+      "themes": [],
+      "featured": true,
+      "placeholder": false
     }
   ]
 }

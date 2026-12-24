@@ -2,7 +2,7 @@
   "name": "Sim Jia Hui",
   "nameIsPlaceholder": false,
   "siteTitle": "Sim Jia Hui",
-  "role": "PhD student in applied mathematics",
+  "role": "PhD student in mathematics",
   "institution": "Tohoku University",
   "location": "Sendai, Japan",
   "email": "sim.jia.hui.s6@dc.tohoku.ac.jp",
@@ -50,13 +50,13 @@
   "interests": ["Folk dancing", "Playing the piano"],
   "gallery": [
     {
-      "caption": "A place you love"
+      "caption": "Folk dancing"
     },
     {
-      "caption": "A moment worth keeping"
+      "caption": "Playing the piano"
     },
     {
-      "caption": "Life beyond equations"
+      "caption": "Life in Sendai"
     }
   ]
 }
