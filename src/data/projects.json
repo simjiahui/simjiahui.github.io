@@ -11,7 +11,7 @@
     "repository": "",
     "demo": "",
     "image": "/images/orbits.svg",
-    "publication": "",
+    "publication": "aaai-27-poster",
     "themes": [
       "reservoir",
       "forecasting",
@@ -51,9 +51,9 @@
       "DirectLiNGAM"
     ],
     "repository": "",
-    "demo": "",
+    "demo": "https://www.mccs.tohoku.ac.jp/g-rips/report/2025/pdf/fujitsu_final_report.pdf",
     "image": "/images/waves.svg",
-    "publication": "",
+    "publication": "causality-symposium-2026",
     "themes": [],
     "featured": true,
     "placeholder": false

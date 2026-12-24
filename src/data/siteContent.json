@@ -98,7 +98,7 @@
     "greeting": "Hello, I’m",
     "namePlaceholder": "Jia Hui",
     "journeyHeading": "How I got here",
-    "journeyParagraph": "I just love math. It’s interesting, and it’s fun!\n\nI studied mathematics at Universiti Sains Malaysia, then came to Tohoku University for my master’s degree on a MEXT scholarship, and stayed for my PhD.",
+    "journeyParagraph": "I just love math. It’s interesting, and it’s fun!\n\nI studied mathematics at Universiti Sains Malaysia, then came to Tohoku University on a MEXT scholarship for my master’s degree in the Chiba Lab, supervised by Prof. Hayato Chiba. I stayed at Tohoku for my PhD and joined the Ando Lab.",
     "educationHeading": "Education",
     "educationEmpty": "Education details will be added here.",
     "experienceHeading": "Research & professional experience",
@@ -249,8 +249,8 @@
       "eyebrow": "Research project",
       "technologiesLabel": "Topics",
       "repository": "Repository",
-      "demo": "Live demo",
-      "publication": "Related publication",
+      "demo": "Read more",
+      "publication": "Related talk or poster",
       "publicRepository": "Public repository",
       "stars": "{count} stars"
     }

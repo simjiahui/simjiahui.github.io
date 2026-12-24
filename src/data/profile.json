@@ -47,16 +47,15 @@
       "href": "/cv.pdf"
     }
   ],
-  "interests": ["Folk dancing", "Playing the piano"],
+  "interests": [
+    "Folk dancing",
+    "Playing the piano"
+  ],
   "gallery": [
     {
-      "caption": "Folk dancing"
-    },
-    {
-      "caption": "Playing the piano"
-    },
-    {
-      "caption": "Life in Sendai"
+      "src": "/images/causality-symposium-talk.jpg",
+      "alt": "Jia Hui speaking into a microphone at a Tohoku Forum for Creativity podium",
+      "caption": "Giving a talk at the causality symposium in Sendai, February 2026. Photo: Tohoku Forum for Creativity"
     }
   ]
 }

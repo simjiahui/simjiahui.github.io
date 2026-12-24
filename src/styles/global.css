@@ -1077,8 +1077,12 @@ select {
   grid-template-columns: repeat(3, 1fr);
   gap: 27px;
 }
+.photo-gallery figure:only-child {
+  grid-column: 1 / -1;
+  max-width: 760px;
+}
 .photo-placeholder {
-  aspect-ratio: 4/5;
+  aspect-ratio: 3/2;
   background: #e5dfe0;
   display: flex;
   flex-direction: column;
@@ -1102,7 +1106,7 @@ select {
 }
 .photo-gallery img {
   width: 100%;
-  aspect-ratio: 4/5;
+  aspect-ratio: 3/2;
   object-fit: cover;
 }
 .photo-gallery figcaption {

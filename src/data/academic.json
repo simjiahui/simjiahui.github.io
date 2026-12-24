@@ -12,7 +12,7 @@
       "institution": "Tohoku University",
       "start": "October 2023",
       "end": "September 2025",
-      "description": "MEXT scholarship. Thesis: Kuramoto Model-Inspired Oscillatory-Driven Hybrid Networks."
+      "description": "Chiba Lab, supervised by Hayato Chiba. MEXT scholarship. Thesis: Kuramoto Model-Inspired Oscillatory-Driven Hybrid Networks."
     },
     {
       "title": "Bachelor’s degree in Mathematics",
@@ -32,6 +32,31 @@
     }
   ],
   "publications": [
+    {
+      "id": "aaai-27-poster",
+      "type": "poster",
+      "title": "Task-Driven Selection and Sizing of Simple Cycle Reservoirs",
+      "authors": [
+        "Jia Hui Sim",
+        "Ryunosuke Fukuzaki",
+        "Hiroyasu Ando"
+      ],
+      "venue": "AAAI-27 Student Abstract and Poster Program, Montréal, Canada",
+      "date": "2027-02-19",
+      "status": "Accepted",
+      "placeholder": false,
+      "featured": true,
+      "themes": [
+        "reservoir",
+        "forecasting"
+      ],
+      "doi": "",
+      "arxiv": "",
+      "pdf": "",
+      "code": "",
+      "slides": "",
+      "bibtex": ""
+    },
     {
       "id": "causality-symposium-2026",
       "type": "talk",
