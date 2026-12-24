@@ -30,6 +30,8 @@ I was really happy to learn so many new things!
 
 I work on reservoir computing, so of course I started wondering about it. I’m pretty sure there are some interesting ways to use TDA for reservoir computing, right??
 
-I’m also pretty sure that this year’s Fujitsu team at G-RIPS Sendai, my 後輩 (kōhai, or juniors), applied TDA to causal graphs. I was on the Fujitsu team in 2025, and [we worked on causal discovery too](/projects/).
+One paper I found pretty interesting is [“Topology Structure Optimization of Reservoirs Using GLMY Homology”](https://arxiv.org/abs/2509.11612) by Yu Chen, Shengwei Wang, and Hongwei Lin. GLMY homology is a kind of homology made for directed graphs, and they use it to improve the structure of a reservoir by adding rings to it.
 
-If you know of any nice ways to combine TDA and reservoir computing, please tell me!
+TDA can be used for causal graphs too! I was lucky enough to watch this year’s Fujitsu team at G-RIPS Sendai, my 後輩 (kōhai, or juniors), present their work on this in August. I was on the Fujitsu team in 2025, and [we also worked on causal discovery](/projects/).
+
+If you know of any other nice ways to combine TDA and reservoir computing, please tell me!
