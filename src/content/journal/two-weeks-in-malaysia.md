@@ -12,7 +12,9 @@ In October, I went back home to Malaysia for two weeks. The main purpose was act
 
 ## Family (and dog) time
 
-I missed my family and my dog soooo much. When I’m in Japan, I survive on daily video calls, so it was really nice to finally be with them in person.
+I missed my family and my dog soooo much. When I’m in Japan, I survive on daily video calls, so it was really nice to finally be with them in person. Just look at this face!
+
+![My small, fluffy brown and white dog looking up at me with its paws on my lap](/images/dog-malaysia-2026.jpg)
 
 I even missed the weather. Malaysia is hot and humid, but I’m used to it, and I much prefer it to chilly Sendai winters.
 
@@ -24,9 +26,15 @@ This is from a coffee shop in Ipoh. I labeled everything for you!
 
 ![A table full of Ipoh food with handwritten labels: wan tan mee, curry mee, chicken curry, kaya toast, fried wontons, salted egg porridge, muah chee, cham, and kai si hor fun](/images/ipoh-food-2026.jpg)
 
-If you ever visit Ipoh, please try the kai si hor fun (鸡丝河粉), which is flat rice noodles in soup with shredded chicken and prawns. It’s the BEST Ipoh food! Kaya toast is another classic. Kaya is a sweet coconut and egg jam, and it goes so well with butter.
+Now, I need to talk about the kai si hor fun (鸡丝河粉), because I just love it so much. It’s flat rice noodles in soup with shredded chicken and prawns. The noodles are so smooth and silky, and the soup is so full of flavor! It’s the BEST Ipoh food, and nothing else comes close. If you ever visit Ipoh, please, please try it.
+
+Kaya toast is another classic. Kaya is a sweet coconut and egg jam, and it goes so well with butter.
 
 And if you can’t choose between coffee and tea, get a cham, which is both mixed together.
+
+## Home, but not quite
+
+It was also kinda weird being home. Like, I’m home, but I’m not, since I’ve gotten used to life in Japan. It was back to using cars instead of public transport. There’s no bowing, but the people are friendlier. And spicy food is actually spicy, haha.
 
 ## Catching up with everyone
 
@@ -35,3 +43,7 @@ I also got to meet my cousins and friends! It was so nice catching up, since I o
 ## “So what do PhD students actually do?”
 
 No one in my family is in academia, so I got this question a lot. I also attempted to explain [reservoir computing](/research/), but only two people in my family really understood 😭
+
+## Working from home (literally)
+
+I’m really thankful that academia is so flexible, at least for those of us who aren’t in wet labs. I could work remotely and still give updates to my prof, even though I wasn’t physically in Japan.
