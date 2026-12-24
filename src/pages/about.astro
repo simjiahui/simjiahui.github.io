@@ -4,7 +4,22 @@ import RichText from "../components/RichText.astro";
 import { siteContent, plain } from "../data/siteContent";
 import PageHeading from "../components/PageHeading.astro";
 import { profile, academic } from "../data";
+import sharp from "sharp";
 const copy = siteContent.about;
+// Gallery photos keep their own shape, so nobody's head gets cropped.
+const gallery = await Promise.all(
+  profile.gallery.map(async (photo) => {
+    let width = 600,
+      height = 400;
+    if (photo.src.startsWith("/")) {
+      const size = await sharp(`public${photo.src}`)
+        .metadata()
+        .catch(() => null);
+      if (size?.width && size.height) ({ width, height } = size);
+    }
+    return { ...photo, width, height };
+  }),
+);
 ---
 
 <Layout
@@ -53,6 +68,8 @@ const copy = siteContent.about;
           class="content-note"
         >
           <RichText text={siteContent.shared.biographyNote} />
+        </p><h3><RichText text={copy.nameHeading} /></h3><p>
+          <RichText text={copy.nameParagraph} />
         </p><h3><RichText text={copy.journeyHeading} /></h3><p>
           <RichText text={copy.journeyParagraph} />
         </p><h3><RichText text={copy.educationHeading} /></h3>{
@@ -130,14 +147,16 @@ const copy = siteContent.about;
         </div>
       </div><div class="photo-gallery">
         {
-          profile.gallery.map((photo, i) => (
-            <figure>
+          gallery.map((photo, i) => (
+            <figure
+              style={`--ratio: ${(photo.width / photo.height).toFixed(3)}`}
+            >
               {photo.src ? (
                 <img
                   src={photo.src}
                   alt={photo.alt}
-                  width="600"
-                  height="400"
+                  width={photo.width}
+                  height={photo.height}
                   loading="lazy"
                 />
               ) : (

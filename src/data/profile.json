@@ -1,5 +1,5 @@
 {
-  "name": "Sim Jia Hui",
+  "name": "Jia Hui Sim",
   "nameIsPlaceholder": false,
   "siteTitle": "Sim Jia Hui",
   "role": "PhD student in mathematics",
@@ -62,6 +62,16 @@
       "src": "/images/causality-symposium-talk.jpg",
       "alt": "Jia Hui speaking into a microphone at a Tohoku Forum for Creativity podium",
       "caption": "Giving a talk at the causality symposium in Sendai, February 2026. Photo: Tohoku Forum for Creativity"
+    },
+    {
+      "src": "/images/piano-anniversary-2026.jpg",
+      "alt": "Jia Hui smiling and singing into a microphone while playing a keyboard",
+      "caption": "Playing the piano and singing at our folk dance club’s 73rd anniversary party, June 2026"
+    },
+    {
+      "src": "/images/masters-defense-surprise.jpg",
+      "alt": "Jia Hui smiling beside a whiteboard that says “Congratulations Kei!!”, holding a paper fan with the character for love and “Kei-chan” written on it",
+      "caption": "My G-RIPS team surprised me with this when I came back from my master’s defense!"
     }
   ]
 }

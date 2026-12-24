@@ -2,18 +2,18 @@
   "_editing": "Edit the wording below. See CONTENT_GUIDE.md for line breaks, italics, and {placeholders}. Keep keys unchanged.",
   "shared": {
     "biography": "I’m a PhD student in mathematics at Tohoku University, and I mostly work on applied problems. I’m supervised by Hiroyasu Ando and belong to the Ando Lab at the Advanced Institute for Materials Research (AIMR). I’m also affiliated with the Mathematical Institute.\n\nMy research interests are reservoir computing, synchronization, causality, and time-series forecasting. Reservoir computing is a way to learn from data that changes over time: the signal passes through a fixed network, and only the final step is trained.",
-    "siteDescription": "Sim Jia Hui is a PhD student in mathematics at Tohoku University, working on reservoir computing, synchronization, and causality.",
+    "siteDescription": "Jia Hui Sim is a PhD student in mathematics at Tohoku University, working on reservoir computing, synchronization, and causality.",
     "headingPunctuation": ".",
     "portraitAlt": "Portrait of Jia Hui",
     "emailLabel": "Email",
     "cvLabel": "CV",
     "sectionLink": "Explore more",
     "skipLink": "Skip to content",
-    "homeLabel": "{name} home",
+    "homeLabel": "{siteTitle} home",
     "menu": "Menu",
     "navigationLabel": "Main navigation",
-    "rssAlternateTitle": "Sim Jia Hui’s Journal",
-    "socialImageAlt": "Sim Jia Hui, PhD student in mathematics at Tohoku University",
+    "rssAlternateTitle": "Jia Hui Sim’s Journal",
+    "socialImageAlt": "Jia Hui Sim, PhD student in mathematics at Tohoku University",
     "footer": {
       "description": "Thank you for being here!",
       "linksHeading": "Find me elsewhere",
@@ -86,7 +86,7 @@
   "about": {
     "meta": {
       "title": "About",
-      "description": "About Sim Jia Hui, a PhD student in mathematics at Tohoku University."
+      "description": "About Jia Hui Sim, a PhD student in mathematics at Tohoku University."
     },
     "heading": {
       "eyebrow": "05 / About",
@@ -96,6 +96,8 @@
     "photoPlaceholder": "Portrait placeholder\nYour photograph belongs here",
     "greeting": "Hello, I’m",
     "namePlaceholder": "Jia Hui",
+    "nameHeading": "About my name",
+    "nameParagraph": "My Chinese name is 沈嘉慧. Sim (沈) is my surname, and Jia Hui (嘉慧) is my given name. In Asia, we typically put the surname before the given name, so you’ll also see my name written as Sim Jia Hui.\n\nIt’s a little hard to pronounce, so my Japanese friends call me Kei, or Kei-chan, from the last character, 慧. It’s read as “Huì” in Mandarin and “Kei” in Japanese. I think it’s so interesting that there are so many ways to read the same character! My surname is another example: 沈 is “Shěn” in Mandarin, but in my family it’s “Sim”.",
     "journeyHeading": "How I got here",
     "journeyParagraph": "I just love math. It’s interesting, and it’s fun!\n\nI studied mathematics at Universiti Sains Malaysia, then came to Tohoku University on a MEXT scholarship for my master’s degree in the Chiba Lab, supervised by Prof. Hayato Chiba. I stayed at Tohoku for my PhD and joined the Ando Lab.",
     "educationHeading": "Education",
@@ -123,7 +125,7 @@
   "research": {
     "meta": {
       "title": "Research",
-      "description": "Research interests of Sim Jia Hui."
+      "description": "Research interests of Jia Hui Sim."
     },
     "heading": {
       "eyebrow": "01 / Research",
@@ -236,7 +238,7 @@
   "projects": {
     "meta": {
       "title": "Projects",
-      "description": "Research projects by Sim Jia Hui."
+      "description": "Research projects by Jia Hui Sim."
     },
     "heading": {
       "eyebrow": "03 / Projects",
@@ -260,7 +262,7 @@
   "journal": {
     "meta": {
       "title": "Journal",
-      "description": "Notes and updates from Sim Jia Hui."
+      "description": "Notes and updates from Jia Hui Sim."
     },
     "heading": {
       "eyebrow": "04 / The journal",
@@ -297,7 +299,7 @@
       "moreLink": "More posts"
     },
     "rss": {
-      "title": "Sim Jia Hui · Journal",
+      "title": "Jia Hui Sim · Journal",
       "description": "Notes on research, math, travel, and everyday life.",
       "samplePrefix": "[Sample article] "
     }
@@ -305,7 +307,7 @@
   "cv": {
     "meta": {
       "title": "Curriculum vitae",
-      "description": "Academic CV of Sim Jia Hui."
+      "description": "Academic CV of Jia Hui Sim."
     },
     "heading": {
       "eyebrow": "06 / Curriculum vitae",

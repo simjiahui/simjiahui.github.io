@@ -1072,12 +1072,12 @@ select {
   font-size: 0.79rem !important;
 }
 .photo-gallery {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   gap: 27px;
 }
-.photo-gallery figure:only-child {
-  grid-column: 1 / -1;
+.photo-gallery figure {
+  flex: var(--ratio, 1.5) 1 calc(var(--ratio, 1.5) * 200px);
   max-width: 760px;
 }
 .photo-placeholder {
@@ -1105,8 +1105,6 @@ select {
 }
 .photo-gallery img {
   width: 100%;
-  aspect-ratio: 3/2;
-  object-fit: cover;
 }
 .photo-gallery figcaption {
   font-size: 0.65rem;
@@ -1810,9 +1808,12 @@ select {
     margin-left: 0;
   }
   .photo-gallery {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     gap: 30px;
     max-width: 360px;
+  }
+  .photo-gallery figure {
+    flex: none;
   }
   .photo-placeholder {
     min-height: 260px;

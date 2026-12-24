@@ -245,6 +245,18 @@ content:
             required: true
             description: Enter real line breaks for new lines and *single asterisks* for italics. Keep
               {placeholders} unchanged. Do not paste HTML.
+          - name: nameHeading
+            label: Name Heading
+            type: text
+            required: true
+            description: Enter real line breaks for new lines and *single asterisks* for italics. Keep
+              {placeholders} unchanged. Do not paste HTML.
+          - name: nameParagraph
+            label: Name Paragraph
+            type: text
+            required: true
+            description: Enter real line breaks for new lines and *single asterisks* for italics. Keep
+              {placeholders} unchanged. Do not paste HTML.
           - name: journeyHeading
             label: Journey Heading
             type: text
