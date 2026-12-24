@@ -8,7 +8,7 @@ sample: false
 draft: false
 ---
 
-In September, I performed a Bulgarian dance called Vidinsko! It was at a dance party organized by an alumnus of our folk dance club, who is in his 50s. He holds it every year, and I was invited to be part of the performance that day!! So honoured!
+In September, I performed a Bulgarian dance called Vidinsko! It was at a dance party organized by an alumnus of our folk dance club, who has been dancing for more than 30 years! He holds it every year, and I was invited to be part of the performance that day!! So honoured!
 
 ![Nine dancers in embroidered Bulgarian costumes, five women standing and four men in red jackets kneeling in front, with their faces blurred](/images/vidinsko-dance-2026.jpg)
 
