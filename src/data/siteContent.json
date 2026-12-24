@@ -184,7 +184,7 @@
     "heading": {
       "eyebrow": "02 / Publications & talks",
       "title": "Publications & talks",
-      "description": "My papers, posters, and talks."
+      "description": "My papers, reports, posters, and talks."
     },
     "recordsLabel": "Publication records",
     "filters": {
@@ -193,6 +193,7 @@
       "journal": "Journal papers",
       "conference": "Conference papers",
       "preprint": "Preprints",
+      "report": "Reports",
       "poster": "Posters",
       "talk": "Talks",
       "seminar": "Invited seminars",
@@ -214,6 +215,7 @@
         "journal": "journal",
         "conference": "conference",
         "preprint": "preprint",
+        "report": "report",
         "poster": "poster",
         "talk": "talk",
         "seminar": "seminar"
@@ -326,7 +328,7 @@
     "recordsHeading": "What’s included",
     "educationCount": "{count} education entries",
     "experienceCount": "{count} experience entries",
-    "publicationCount": "{count} publications & posters",
+    "publicationCount": "{count} publications, reports & posters",
     "talkCount": "{count} talks & seminars",
     "generatedNote": "Updated with this website"
   },

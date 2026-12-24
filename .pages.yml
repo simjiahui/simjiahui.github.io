@@ -550,6 +550,7 @@ content:
                 - journal
                 - conference
                 - preprint
+                - report
                 - poster
                 - talk
                 - seminar
@@ -1106,6 +1107,10 @@ content:
                 label: Preprint
                 type: string
                 required: true
+              - name: report
+                label: Report
+                type: string
+                required: true
               - name: poster
                 label: Poster
                 type: string
@@ -1192,6 +1197,10 @@ content:
                     required: true
                   - name: preprint
                     label: Preprint
+                    type: string
+                    required: true
+                  - name: report
+                    label: Report
                     type: string
                     required: true
                   - name: poster

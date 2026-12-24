@@ -177,7 +177,7 @@ try {
   );
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto(base + "/publications/", { waitUntil: "networkidle" });
-  for (const type of ["journal", "preprint"]) {
+  for (const type of ["journal", "preprint", "report"]) {
     const expected = academic.publications.filter(
       (p) => p.type === type,
     ).length;

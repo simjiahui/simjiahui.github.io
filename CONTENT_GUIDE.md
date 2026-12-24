@@ -195,7 +195,7 @@ This template is **illustrative only**. Replace every placeholder before setting
 ```
 
 - Use a unique lowercase `id` containing letters, numbers, and hyphens. It becomes a link anchor.
-- Valid types: `journal`, `conference`, `preprint`, `poster`, `talk`, `seminar`.
+- Valid types: `journal`, `conference`, `preprint`, `report`, `poster`, `talk`, `seminar`.
 - Use a real `YYYY-MM-DD` date. Do not guess missing dates or metadata.
 - `placeholder: true` shows a sample label and **excludes the entry from the CV**. Change to `false` only after verifying the full record.
 - `featured: true` selects it for the homepage.

@@ -91,7 +91,7 @@ try {
     .sort((a, b) => b.date.localeCompare(a.date));
   for (const [label, records] of [
     [
-      "Publications & posters",
+      "Publications, reports & posters",
       verified.filter((p) => !["talk", "seminar"].includes(p.type)),
     ],
     [

@@ -24,6 +24,7 @@ export const publicationSchema = z.object({
     "journal",
     "conference",
     "preprint",
+    "report",
     "poster",
     "talk",
     "seminar",

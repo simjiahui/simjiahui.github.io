@@ -99,6 +99,29 @@
       "code": "",
       "slides": "",
       "bibtex": ""
+    },
+    {
+      "id": "g-rips-fujitsu-report",
+      "type": "report",
+      "title": "G-RIPS Sendai 2025 Fujitsu Group Final Report",
+      "authors": [
+        "Jamin Kochman",
+        "Nicole Lacey",
+        "Joseph Nyingi",
+        "Jia Hui Sim"
+      ],
+      "venue": "G-RIPS Sendai 2025, Tohoku University",
+      "date": "2025-08-07",
+      "status": "Project report",
+      "placeholder": false,
+      "featured": false,
+      "themes": [],
+      "doi": "",
+      "arxiv": "",
+      "pdf": "https://www.mccs.tohoku.ac.jp/g-rips/report/2025/pdf/fujitsu_final_report.pdf",
+      "code": "",
+      "slides": "",
+      "bibtex": ""
     }
   ]
 }
