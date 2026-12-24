@@ -789,6 +789,7 @@ content:
             - Mathematics
             - Life & Other Things
           multiple: false
+        default: Life & Other Things
       - name: tags
         label: Tags
         type: string
