@@ -209,7 +209,7 @@ try {
     );
   }
   await page.goto(base + "/journal/", { waitUntil: "networkidle" });
-  for (const category of ["Mathematics", "Research Notes"]) {
+  for (const category of ["Mathematics", "Conferences & Travel"]) {
     const expected = published.filter(
       (post) => post.category === category,
     ).length;

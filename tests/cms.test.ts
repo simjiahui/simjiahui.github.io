@@ -234,7 +234,6 @@ test("journal controls retain Markdown frontmatter/body and safe publication def
   assert.equal(fields.body.options.switcher, true);
   assert.equal(fields.draft.default, true);
   assert.deepEqual(fields.category.options.values, [
-    "Research Notes",
     "Conferences & Travel",
     "Mathematics",
     "Life & Other Things",

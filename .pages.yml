@@ -283,6 +283,18 @@ content:
             label: Interests Empty
             type: string
             required: true
+          - name: moonHeading
+            label: Moon Heading
+            type: text
+            required: true
+            description: Enter real line breaks for new lines and *single asterisks* for italics. Keep
+              {placeholders} unchanged. Do not paste HTML.
+          - name: moonParagraph
+            label: Moon Paragraph
+            type: text
+            required: true
+            description: Enter real line breaks for new lines and *single asterisks* for italics. Keep
+              {placeholders} unchanged. Do not paste HTML.
           - name: gallery
             label: Gallery
             type: object
@@ -400,9 +412,23 @@ content:
           existing placeholder.
       - name: interests
         label: Interests
-        type: string
-        list: true
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
         default: []
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+            default: ""
+          - name: description
+            label: Description
+            type: text
+            required: false
+            default: ""
       - name: links
         label: Social and professional links
         type: object
@@ -785,7 +811,6 @@ content:
         required: true
         options:
           values:
-            - Research Notes
             - Conferences & Travel
             - Mathematics
             - Life & Other Things
@@ -859,10 +884,6 @@ content:
                 required: true
                 description: Enter real line breaks for new lines and *single asterisks* for italics. Keep
                   {placeholders} unchanged. Do not paste HTML.
-              - name: privacy
-                label: Privacy
-                type: string
-                required: true
               - name: colophonLink
                 label: Colophon Link
                 type: string
@@ -1343,14 +1364,6 @@ content:
                 required: true
               - name: publication
                 label: Publication
-                type: string
-                required: true
-              - name: publicRepository
-                label: Public Repository
-                type: string
-                required: true
-              - name: stars
-                label: Stars
                 type: string
                 required: true
       - name: journal

@@ -115,11 +115,12 @@ try {
     await page.locator("[data-journal-count]").innerText(),
     journalLabel(published.length),
   );
-  await page.selectOption("#journal-category", "Research Notes");
+  await page.selectOption("#journal-category", "Conferences & Travel");
   assert.equal(
     await page.locator("[data-journal-count]").innerText(),
     journalLabel(
-      published.filter((post) => post.category === "Research Notes").length,
+      published.filter((post) => post.category === "Conferences & Travel")
+        .length,
     ),
   );
   for (const label of await page

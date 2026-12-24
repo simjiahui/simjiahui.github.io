@@ -779,7 +779,7 @@ select {
   background: #101e32;
 }
 .project-copy .eyebrow {
-  color: var(--pink);
+  color: #8c526e;
   font-size: 0.58rem;
 }
 .project-copy h3 {
@@ -788,7 +788,6 @@ select {
 }
 .project-copy > p:not(.eyebrow) {
   font-size: 0.85rem;
-  color: #b3c2d1;
 }
 .tags {
   list-style: none;
@@ -2041,5 +2040,101 @@ select {
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
+  }
+}
+
+.interests h4 {
+  margin: 20px 0 6px;
+}
+.interests p {
+  font-size: 0.88rem;
+}
+
+/* Phones: moon, introduction, and waves share the first screen instead of overlapping. */
+@media (max-width: 699px) {
+  .lunar-hero {
+    --hero-height: clamp(560px, calc(100svh - 73px), 820px);
+    height: var(--hero-height);
+    min-height: 0;
+  }
+  .hero-inner {
+    min-height: 0;
+  }
+  .hero-topline {
+    display: none;
+  }
+  .hero-copy {
+    padding: calc(var(--hero-height) * 0.35) 0 0;
+  }
+  .hero-copy h1 {
+    font-size: clamp(3.4rem, 17vw, 4.4rem);
+    margin-bottom: 12px;
+  }
+  .hero-subtitle {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+  }
+  .hero-description {
+    line-height: 1.7;
+    margin-bottom: 0;
+  }
+  .hero-actions {
+    gap: 10px 15px;
+    margin-top: 16px;
+  }
+  .hero-primary-actions {
+    display: contents;
+  }
+  .hero-actions .button {
+    min-height: 44px;
+    padding: 10px 14px;
+  }
+  .hero-actions .subtle-link .arrow-icon {
+    display: none;
+  }
+  .hero-bottom {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 14px;
+  }
+  .scroll-cue {
+    gap: 8px;
+    white-space: nowrap;
+  }
+  .moon-readout {
+    position: absolute;
+    top: calc(var(--hero-height) * 0.18);
+    left: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    font-size: 0.6rem;
+    transform: translateY(-50%);
+  }
+  .readout-dot,
+  .readout-divider {
+    display: none;
+  }
+  .lunar-date {
+    margin-left: 0;
+  }
+  .scene-shade {
+    background: linear-gradient(
+      180deg,
+      transparent 34%,
+      rgba(11, 20, 36, 0.6) 42%,
+      rgba(11, 20, 36, 0.6) 70%,
+      transparent 78%
+    );
+  }
+}
+@media (max-width: 389px) {
+  .hero-actions {
+    gap: 10px;
+  }
+  .hero-actions .button {
+    padding-inline: 11px;
+    gap: 8px;
   }
 }

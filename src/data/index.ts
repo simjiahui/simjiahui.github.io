@@ -12,7 +12,14 @@ export const profileSchema = z.object({
   location: z.string(),
   email: z.union([z.literal(""), z.email()]).default(""),
   portrait: z.string().default(""),
-  interests: z.array(z.string()).default([]),
+  interests: z
+    .array(
+      z.object({
+        name: z.string().min(1),
+        description: z.string().default(""),
+      }),
+    )
+    .default([]),
   links: z
     .array(
       z.object({

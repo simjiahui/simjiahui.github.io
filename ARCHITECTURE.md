@@ -42,8 +42,6 @@ Filter counts, citation feedback, and dynamic lunar readouts receive their text 
 
 `src/content.config.ts` uses Astro content collections and a filesystem loader. Markdown frontmatter validates at build time. Non-draft posts are sorted for listings and RSS. KaTeX renders formulas at build time, including MathML for assistive technologies; Shiki highlights code without a browser runtime.
 
-`src/lib/github.ts` fetches only explicitly curated public repository metadata, with a 4-second timeout. It accepts only GitHub repository URLs, stores non-secret metadata under ignored `.cache/github`, and falls back on error. No private repository API, browser request, or token is required. The current sample intentionally has no repository URL.
-
 ## Astronomy and calendar: what is calculated
 
 Astronomy Engine supplies:

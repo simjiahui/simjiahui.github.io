@@ -141,7 +141,7 @@ if (canvas) {
         stamp(paint, skyCell(scene, col, row), col, row);
   }
   function build() {
-    const baseHeight = width < 700 ? 9 : Math.max(8.5, width / (350 * 0.58));
+    const baseHeight = width < 700 ? 8 : Math.max(8.5, width / (350 * 0.58));
     scene = createScene(
       width,
       height,
@@ -204,10 +204,7 @@ if (canvas) {
     const nextWidth = container.clientWidth,
       nextHeight = container.clientHeight;
     if (nextWidth <= 0 || nextHeight <= 0) return;
-    const nextDpr = Math.min(
-      devicePixelRatio || 1,
-      nextWidth < 700 ? 1.25 : 1.5,
-    );
+    const nextDpr = Math.min(devicePixelRatio || 1, 1.5);
     if (nextWidth === width && nextHeight === height && nextDpr === dpr) return;
     width = nextWidth;
     height = nextHeight;

@@ -3,12 +3,10 @@ import type { projects as projectData } from "../data";
 import RichText from "../components/RichText.astro";
 import { siteContent, plain } from "../data/siteContent";
 import { academic } from "../data";
-import { repositoryMetadata } from "../lib/github";
 interface Props {
   project: (typeof projectData)[number];
 }
 const { project: p } = Astro.props;
-const metadata = p.repository ? await repositoryMetadata(p.repository) : null;
 const publication = academic.publications.find(
   (pub) => pub.id === p.publication,
 );
@@ -68,13 +66,6 @@ const isApp = /^https:\/\/[^/]+\.streamlit\.app(\/|$)/.test(p.demo);
           </a>
         )
       }
-    </div>{
-      metadata && (
-        <p class="meta">
-          {metadata.language ?? copy.publicRepository} ·{" "}
-          <RichText text={copy.stars} variables={{ count: metadata.stars }} />
-        </p>
-      )
-    }
+    </div>
   </div>
 </article>

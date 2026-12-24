@@ -17,7 +17,6 @@
     "footer": {
       "description": "Thank you for being here!",
       "linksHeading": "Find me elsewhere",
-      "privacy": "No cookies, no tracking.",
       "colophonLink": "About this website"
     }
   },
@@ -35,7 +34,7 @@
     "illumination": "{percent}% illuminated",
     "observation": {
       "eyebrow": "Today’s moon",
-      "festivalFallback": "Using the real-time lunar phase following the UTC+8 timezone, independent of your device’s timezone.",
+      "festivalFallback": "Using the real-time lunar phase following the UTC+8 timezone.",
       "explanationLink": "How the moon and sea are made",
       "summary": "Observation notes & calendar",
       "reference": "Reference sky: {referenceName} ({referenceLatitude}, {referenceLongitude}). ",
@@ -104,6 +103,8 @@
     "experienceHeading": "Research & professional experience",
     "interestsHeading": "Outside of math",
     "interestsEmpty": "Hobbies will be added here.",
+    "moonHeading": "Why the moon?",
+    "moonParagraph": "The moon has always fascinated me. In Chinese culture, many of our festivals follow the lunar calendar, so I thought it would be nice to have a touch of my culture on my homepage. And I just think ASCII art looks cool!",
     "gallery": {
       "eyebrow": "A few photos",
       "heading": "Gallery",
@@ -253,9 +254,7 @@
       "repository": "Repository",
       "demo": "Read more",
       "app": "Try the app",
-      "publication": "Related talk or poster",
-      "publicRepository": "Public repository",
-      "stars": "{count} stars"
+      "publication": "Related talk or poster"
     }
   },
   "journal": {
@@ -272,10 +271,6 @@
     "categoryLabel": "Browse by category",
     "allCategories": "All posts",
     "categories": [
-      {
-        "value": "Research Notes",
-        "label": "Research Notes"
-      },
       {
         "value": "Conferences & Travel",
         "label": "Conferences & Travel"
@@ -351,7 +346,7 @@
       "title": "About this website",
       "description": "How the moon, the calendar, and the animated sea on the homepage work."
     },
-    "moonHeading": "The moon is real, the sea isn’t",
+    "moonHeading": "The moon and the sea",
     "astronomyParagraph": "Astronomy Engine calculates the current Sun–Moon elongation, illuminated fraction, and topocentric moon coordinates. Waxing and waning are derived from the full 0–360° phase angle. The reference location is {referenceName}: {referenceLatitude}, {referenceLongitude}, elevation {referenceElevation} m.",
     "moonArtParagraph": "The ASCII disc is a procedural sphere with illustrative crater texture. It represents the real lunar phase, not a photographic lunar map. Its placement is composed for the page, rather than projected from the reference sky. Its phase orientation is fixed north-up; local sky rotation and libration are not rendered. The reference altitude and azimuth are available in the homepage observation notes.",
     "motionHeading": "How the animation moves",
@@ -362,7 +357,7 @@
     "accessibilityHeading": "Performance and accessibility",
     "accessibilityParagraph": "The renderer targets 30 frames per second, caps pixel density, lowers the character count on small screens, and adapts if drawing is too costly. It pauses in hidden tabs and when the scene leaves the viewport. Reduced-motion preferences produce a still scene. Without JavaScript or Canvas, a pre-rendered ASCII snapshot remains visible; its date reflects the last site build.",
     "technologyHeading": "How it’s built",
-    "technologyParagraph": "This is a static Astro website hosted on GitHub Pages. Fonts are bundled locally: Cormorant Garamond and DM Sans (SIL Open Font License). There are no required paid APIs, cookies, analytics, or tracking scripts. Public GitHub metadata, when configured, is fetched only during builds and can fail without breaking the site.",
+    "technologyParagraph": "This is a static Astro website hosted on GitHub Pages. Fonts are bundled locally: Cormorant Garamond and DM Sans (SIL Open Font License). There are no required paid APIs, cookies, analytics, or tracking scripts.",
     "cvParagraph": "Placeholder entries are labeled and are excluded from the generated academic CV. The PDF uses PDFKit, an open-source generator, and shares its academic data with the website.",
     "sourceLink": "Explore the source"
   }

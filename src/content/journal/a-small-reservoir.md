@@ -2,7 +2,7 @@
 title: "A small reservoir, a long memory"
 description: "An illustrative research note on the intuition behind echo-state networks."
 date: 2026-01-02
-category: Research Notes
+category: Mathematics
 tags: [reservoir computing, dynamics, sample]
 cover: /images/network.svg
 coverAlt: "An abstract network of pink and blue connections"

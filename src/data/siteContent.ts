@@ -24,7 +24,6 @@ const contentShape = z.strictObject({
     footer: z.strictObject({
       description: z.string(),
       linksHeading: z.string(),
-      privacy: z.string(),
       colophonLink: z.string(),
     }),
   }),
@@ -111,6 +110,8 @@ const contentShape = z.strictObject({
     experienceHeading: z.string(),
     interestsHeading: z.string(),
     interestsEmpty: z.string(),
+    moonHeading: z.string(),
+    moonParagraph: z.string(),
     gallery: z.strictObject({
       eyebrow: z.string(),
       heading: z.string(),
@@ -231,8 +232,6 @@ const contentShape = z.strictObject({
       demo: z.string(),
       app: z.string(),
       publication: z.string(),
-      publicRepository: z.string(),
-      stars: z.string(),
     }),
   }),
   journal: z.strictObject({
@@ -251,7 +250,6 @@ const contentShape = z.strictObject({
     categories: z.array(
       z.strictObject({
         value: z.enum([
-          "Research Notes",
           "Conferences & Travel",
           "Mathematics",
           "Life & Other Things",
@@ -383,12 +381,12 @@ export const siteContentSchema = contentShape.superRefine((content, ctx) => {
   const categories = content.journal.categories.map(
     (category) => category.value,
   );
-  if (categories.length !== 4 || new Set(categories).size !== 4)
+  if (categories.length !== 3 || new Set(categories).size !== 3)
     ctx.addIssue({
       code: "custom",
       path: ["journal", "categories"],
       message:
-        "Keep each of the four category values once; edit their labels instead.",
+        "Keep each of the three category values once; edit their labels instead.",
     });
 });
 export const siteContent = siteContentSchema.parse(rawContent);

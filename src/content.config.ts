@@ -8,7 +8,6 @@ const journal = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     category: z.enum([
-      "Research Notes",
       "Conferences & Travel",
       "Mathematics",
       "Life & Other Things",

@@ -63,7 +63,7 @@ Before deleting or renaming an uploaded file, remove/update all references to it
 
 ## Publish a journal article
 
-1. On your working branch, open **Journal / blog articles** and create an entry. Enter the title, short summary, publication date, and one of the four category options. The date picker stores `YYYY-MM-DD`; the website's existing UTC+8 date handling is unchanged.
+1. On your working branch, open **Journal / blog articles** and create an entry. Enter the title, short summary, publication date, and one of the three category options. The date picker stores `YYYY-MM-DD`; the website's existing UTC+8 date handling is unchanged.
 2. Add tags and an optional cover with alternative text. Leave **Draft** on while writing. Leave **Sample** off for real writing; the existing demonstrations keep Sample on.
 3. Use the **Article body → Editor** toolbar for headings, paragraphs, emphasis, lists, links, and images. The output is Markdown below YAML frontmatter in the same `.md` format Astro already reads.
 4. For equations (`$...$` / `$$...$$`), fenced code, or unusual Markdown, switch to **Source before editing the body**. The visual editor does not guarantee a lossless round trip for all LaTeX/Markdown extensions. Keep technical articles in Source mode and inspect the diff; do not convert existing mathematical articles through visual mode. Editing only frontmatter does not require changing the body.
@@ -220,7 +220,7 @@ Use **Add file → Create new file**. Name it `src/content/journal/your-short-ti
 title: "Your article title"
 description: "A short, accurate summary."
 date: 2026-01-01
-category: Research Notes
+category: Mathematics
 tags: [mathematics, notes]
 cover: /images/waves.svg
 coverAlt: "An illustrated moon over ocean waves"
@@ -241,7 +241,7 @@ L=D-A
 $$
 ```
 
-Use your real publication date. Choose exactly one category: **Research Notes**, **Conferences & Travel**, **Mathematics**, **Life & Other Things**. Tags are free-form. Use triple backticks followed by `python`, `typescript`, or another language for code highlighting.
+Use your real publication date. Choose exactly one category: **Conferences & Travel**, **Mathematics**, **Life & Other Things**. Tags are free-form. Use triple backticks followed by `python`, `typescript`, or another language for code highlighting.
 
 - Keep `draft: true` while writing: drafts do not receive routes, appear in listings, or enter RSS/sitemap.
 - Change it to `false` when ready. Future dates are not a scheduling system: a non-draft post is immediately visible after deployment.

@@ -48,8 +48,14 @@
     }
   ],
   "interests": [
-    "Folk dancing",
-    "Playing the piano"
+    {
+      "name": "Folk dancing",
+      "description": "I love Hungarian dances that let me get spun around, and Bulgarian dances where everyone holds on to each other’s belts. The Bulgarian ones have really interesting asymmetric rhythms, with some beats longer than others. They can be tricky to learn, but they’re beautiful when everyone dances in sync!"
+    },
+    {
+      "name": "Playing the piano",
+      "description": "I’ve been playing the piano since I was 3 years old. I have ABRSM Grade 8, the ALCM and DipLCM diplomas from the London College of Music (LCM), and Yamaha Grade 5.\n\nThese days I play as a hobby. I enjoy playing pieces like Liszt’s “Un Sospiro”, where the melody floats over flowing arpeggios and passes from hand to hand, and Chopin’s Ballade No. 1, which starts out quietly and builds up to a wild ending."
+    }
   ],
   "gallery": [
     {

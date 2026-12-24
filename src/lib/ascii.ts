@@ -100,6 +100,17 @@ export interface Scene {
   light: ReturnType<typeof lunarLight>;
   forcing: TidalGeometry | number;
 }
+/** Phones give the moon its own space above the text; wider screens set it beside the text. */
+function moonPlacement(width: number, height: number, mobile: boolean) {
+  return {
+    moonX: width * (mobile ? 0.7 : 0.775),
+    moonY: height * (mobile ? 0.18 : 0.265),
+    radius: Math.min(
+      width * (mobile ? 0.24 : 0.112),
+      height * (mobile ? 0.145 : 0.163),
+    ),
+  };
+}
 export function createScene(
   width: number,
   height: number,
@@ -117,12 +128,7 @@ export function createScene(
     rows: Math.ceil(height / cellHeight),
     cw,
     ch: cellHeight,
-    moonX: width * (mobile ? 0.7 : 0.775),
-    moonY: height * (mobile ? 0.19 : 0.265),
-    radius: Math.min(
-      width * (mobile ? 0.19 : 0.112),
-      height * (mobile ? 0.11 : 0.163),
-    ),
+    ...moonPlacement(width, height, mobile),
     mobile,
     fraction: clamp(fraction),
     angle,
@@ -199,7 +205,11 @@ export interface WaterFrame {
 export function waterFrame(scene: Scene, time: number): WaterFrame {
   return {
     time,
-    horizon: scene.height * (0.55 + tidalEnvelope(time, scene.forcing) * 0.019),
+    // On phones the sea starts below the text, so the waves have a clear band of their own.
+    horizon:
+      scene.height *
+      ((scene.mobile ? 0.76 : 0.55) +
+        tidalEnvelope(time, scene.forcing) * 0.019),
     phases: wavePhases(time),
     lightX:
       scene.moonX +
@@ -244,7 +254,8 @@ export function waterCell(
   const fine = smooth(0.015, 0.09, wave.ripple);
   const ambient =
     (0.035 + crest * 0.06 + ridge * 0.43 + fine * 0.08 * crest) *
-    (0.65 + fresnel * 0.35);
+    (0.65 + fresnel * 0.35) *
+    (scene.mobile ? 1.6 : 1); // The phone's sea is a narrow band, so it needs more contrast.
   const light = clamp((ambient + reflection * 0.8) * distant);
   const shade = clamp(light ** 0.82);
   let glyph = seaCodes[Math.max(1, Math.floor(shade * (seaCodes.length - 1)))]!;
@@ -274,7 +285,7 @@ export function staticScene(
   forcing?: TidalGeometry,
 ) {
   const cols = mobile ? 64 : 196,
-    rows = mobile ? 92 : 84;
+    rows = mobile ? 60 : 84;
   const scene = createScene(
     cols * 0.58 * 10,
     rows * 10,
@@ -285,12 +296,7 @@ export function staticScene(
   );
   // Geometry is selected by the rendered snapshot dimensions, not the grid count.
   scene.mobile = mobile;
-  scene.moonX = scene.width * (mobile ? 0.7 : 0.775);
-  scene.moonY = scene.height * (mobile ? 0.19 : 0.265);
-  scene.radius = Math.min(
-    scene.width * (mobile ? 0.19 : 0.112),
-    scene.height * (mobile ? 0.11 : 0.163),
-  );
+  Object.assign(scene, moonPlacement(scene.width, scene.height, mobile));
   const frame = waterFrame(scene, 0),
     sample: WaveSample = { height: 0, slopeX: 0, slopeZ: 0, ripple: 0 };
   return Array.from({ length: rows }, (_, row) =>

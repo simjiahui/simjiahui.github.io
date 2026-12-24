@@ -123,7 +123,7 @@ try {
     title: "CMS article fixture",
     description: "CMS article summary",
     date: "2026-01-02",
-    category: "Research Notes",
+    category: "Mathematics",
     tags: ["cms-fixture"],
     cover: "/images/orbits.svg",
     coverAlt: "CMS orbital illustration",

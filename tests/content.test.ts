@@ -2,7 +2,6 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { academic, projects, profile } from "../src/data/index";
 import { publicationSchema, academicSchema } from "../src/data/schema";
-import { repositoryMetadata } from "../src/lib/github";
 import { readFile } from "node:fs/promises";
 import YAML from "yaml";
 test("site content validates, academic IDs are unique, and samples are marked", () => {
@@ -28,10 +27,6 @@ test("publication schema rejects invalid dates, unsafe links, and unknown types"
       publicationSchema.safeParse({ ...base, ...patch }).success,
       false,
     );
-});
-test("missing GitHub repository is handled without a network call", async () => {
-  assert.equal(await repositoryMetadata(""), null);
-  assert.equal(await repositoryMetadata("https://invalid.example/repo"), null);
 });
 test("Pages workflow has gated deployment, official action, and minimal permissions", async () => {
   const workflow = YAML.parse(
