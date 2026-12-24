@@ -1,6 +1,6 @@
 ---
 title: "Fujitsu SRL conference in Osaka"
-description: "A trip to Osaka for the 4th Fujitsu Small Research Lab National Conference, with a quantum computer lab, a very realistic crocodile, and some sightseeing."
+description: "A trip to Osaka for the 4th Fujitsu Small Research Lab National Conference, with a quantum computer lab, a very realistic crocodile, and some good food."
 date: 2026-09-17
 category: Conferences & Travel
 tags: [Fujitsu, Osaka, quantum computing]
@@ -18,6 +18,12 @@ Fujitsu’s Small Research Labs place Fujitsu researchers inside universities, s
 
 I’ve also worked on a causal discovery project with Fujitsu, as part of G-RIPS Sendai 2025. You can read about it on my [Projects page](/projects/).
 
+## Bridging academia and industry
+
+What I enjoyed most was that the speakers talked a lot about bridging the gap between academia and industry. I still remember one of them saying something like this:
+
+> Academia does research that no one might care about, but industry can turn it into products that people can benefit from.
+
 ## Visiting the quantum computer lab
 
 We also got to tour the university’s Center for Quantum Information and Quantum Biology (QIQB) and visit their quantum computer lab.
@@ -32,7 +38,9 @@ It’s a model of the Machikane crocodile. Its fossil was found in 1964 during c
 
 ## Sightseeing in Dotonbori
 
-After the conference, I went sightseeing in Dotonbori with a friend. It’s full of giant signs, including this drumming clown, Kuidaore Taro.
+After the conference, I went sightseeing in Dotonbori with a friend. It’s full of giant signs, including the drumming clown Kuidaore Taro in the photo below.
+
+Dotonbori has amazing takoyaki and okonomiyaki! But this wasn’t my first time in Osaka, so my friend took me to a Xinjiang restaurant instead. I had lamb skewers and homemade yoghurt.
 
 ![Giant drumming clown in red and white stripes above the shops in Dotonbori, Osaka](/images/osaka-dotonbori.jpg)
 
