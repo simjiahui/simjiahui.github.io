@@ -1,13 +1,13 @@
 ---
 title: "Where were all the girls?"
 description: "A little essay about being a woman in math, in Malaysia and in Japan."
-date: 2026-12-25
+date: 2026-12-29
 category: Life & Other Things
 tags: [women in STEM, mathematics, essay]
 cover: /images/where-were-all-the-girls.svg
 coverAlt: "Drawing of a classroom seen from above, with rows of blue seats and only three pink ones"
 sample: false
-draft: false
+draft: true
 ---
 
 “Can I ask for your advice? I really like physics, but I’m afraid that if I pursue that in university, I won’t be able to find a boyfriend.”
