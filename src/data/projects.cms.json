@@ -22,6 +22,28 @@
       "placeholder": false
     },
     {
+      "id": "does-wiring-matter",
+      "title": "Does wiring matter?",
+      "description": "A reservoir computer learns from signals using a network that never changes. So does it matter how that network is connected? In this interactive explainer, you can pick a wiring, send a pulse through it, and see how well it remembers and predicts. In my experiments, a simple ring remembered more than a random network, but the random network was better at predicting a chaotic signal. So yes, it matters, but there’s no single best wiring!",
+      "technologies": [
+        "Reservoir computing",
+        "Networks",
+        "Time series",
+        "Python"
+      ],
+      "repository": "https://github.com/simjiahui/does-wiring-matter",
+      "demo": "https://does-wiring-matter.streamlit.app/",
+      "image": "/images/does-wiring-matter.svg",
+      "publication": "",
+      "themes": [
+        "reservoir",
+        "networks",
+        "forecasting"
+      ],
+      "featured": true,
+      "placeholder": false
+    },
+    {
       "id": "folk-dance-synchronization-lab",
       "title": "Folk Dance Synchronization Lab",
       "description": "I love folk dancing and I study synchronization, so I put the two together! In this interactive app, simulated dancers are pulled into step by touch, sight, and music. You can change the formation and rhythm and see what happens. In my simulations, dancers in a closed circle usually synchronized better than those in an open line when each link was equally strong. It’s a mathematical model, not a study of real dancers.",
