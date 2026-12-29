@@ -7,7 +7,7 @@ tags: [women in STEM, mathematics, essay]
 cover: /images/where-were-all-the-girls.svg
 coverAlt: "Drawing of a classroom seen from above, with rows of blue seats and only three pink ones"
 sample: false
-draft: true
+draft: false
 ---
 
 “Can I ask for your advice? I really like physics, but I’m afraid that if I pursue that in university, I won’t be able to find a boyfriend.”
