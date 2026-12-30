@@ -12,7 +12,7 @@ draft: true
 
 I keep meeting people with PhDs whose parents also have PhDs. When the parents don’t have one, they turn out to have a master’s. After the first few I started to notice, and after the first dozen I started to get suspicious.
 
-People at the top bring in new people, who are told that one day they’ll be at the top too, if they bring in people of their own. I’ve heard of this business model. It usually involves leggings or vitamins.
+People with PhDs raise children who get PhDs, who will presumably raise children who get PhDs. Everyone seems to have been brought in by someone who was already inside. I’ve heard of this business model. It usually involves leggings or vitamins.
 
 My parents didn’t go to university. So either I’m a glitch in the system, or I’m the new recruit.
 
@@ -24,17 +24,11 @@ Twelve percent was lower than I expected. It’s still enormous next to the gene
 
 Then there’s the number I wasn’t looking for. About 15% of those new math PhDs had parents who never went past high school. That’s more than the ones with a PhD parent. Apparently there are plenty of us. I’d just never noticed!
 
-## The pyramid test
+## So, is it a pyramid scheme?
 
-Parents with PhDs don’t make a pyramid scheme, though. A pyramid needs a constant supply of strangers. If the same families keep turning up, that’s closer to a family business, like a bakery where the children grow up knowing how the oven works.
+Not really. A pyramid scheme needs a constant supply of strangers, and it falls apart when it runs out of them. With PhDs, the same families turn up far more often than you’d expect. That’s closer to a family business, like a bakery where the children grow up knowing how the oven works.
 
-The better place to look for a pyramid is between professors and their students. Some researchers did exactly that, [borrowing a number from epidemiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC4309283). You may remember R0 from the pandemic: how many people each infected person goes on to infect. They worked it out for PhDs. Over a whole career, the average American engineering professor produces about 7.8 of them.
-
-Suppose every one of those became a professor and did the same. After five generations, a single professor would have nearly 29,000 academic descendants in the latest generation alone. By the twelfth, there would be more professors than people on Earth.
-
-So most of them can’t become professors. If the number of jobs stays fixed, only about one in eight will. As shapes go, that is definitely a pyramid.
-
-I don’t think it’s a scheme, however. In a real one, the people at the bottom walk away with nothing but a garage full of vitamins. People with PhDs mostly walk away with jobs, just not the one their professor has. In the US, [their unemployment rate was 1.8% in 2025](https://www.bls.gov/emp/tables/unemployment-earnings-education.htm). The unfair part is when nobody tells you about the one in eight before you sign up.
+There’s nothing wrong with a family bakery. But it’s a lot easier to become a baker if you grew up above the shop. Those of us whose parents didn’t go to university had to walk in off the street and ask what all the flour was for.
 
 ## The more you learn, the more you earn?
 
