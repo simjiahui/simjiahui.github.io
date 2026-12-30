@@ -36,6 +36,15 @@ function paragraph(text: string, size = 11) {
   doc.fillColor("#202020").text(text, { width: usableWidth, lineGap: 3 });
   doc.moveDown(0.4);
 }
+// "2027-02-19" becomes "February 2027"; anything else is left as written.
+function monthAndYear(date: string) {
+  const [, year, month] = /^(\d{4})-(\d{2})(?:-\d{2})?$/.exec(date) ?? [];
+  if (!year || !month) return date;
+  return new Date(Date.UTC(Number(year), Number(month) - 1)).toLocaleDateString(
+    "en-GB",
+    { month: "long", year: "numeric", timeZone: "UTC" },
+  );
+}
 function section(title: string) {
   ensure(65);
   doc
@@ -71,7 +80,7 @@ try {
     );
   section("Research interests");
   paragraph(
-    "Dynamical systems; reservoir computing; machine learning; network topology; synchronization; time-series forecasting.",
+    "Dynamical systems; reservoir computing; machine learning; network topology; synchronization; causality; time-series forecasting.",
   );
   for (const [label, entries] of [
     ["Education", academic.education],
@@ -104,7 +113,9 @@ try {
     for (const p of records) {
       ensure(80);
       doc.font(heading).fontSize(11).text(p.title, { width: usableWidth });
-      paragraph(`${p.authors.join(", ")}. ${p.venue}. ${p.date}. ${p.status}.`);
+      paragraph(
+        `${p.authors.join(", ")}. ${p.venue}. ${monthAndYear(p.date)}. ${p.status}.`,
+      );
       const urls = [
         p.doi && `https://doi.org/${p.doi}`,
         p.arxiv && `https://arxiv.org/abs/${p.arxiv}`,
@@ -127,6 +138,14 @@ try {
         doc.moveDown(0.25);
       }
     }
+  }
+  if (academic.languages.length) {
+    section("Languages");
+    paragraph(
+      academic.languages
+        .map((l) => (l.level ? `${l.name}: ${l.level}` : l.name))
+        .join("\n"),
+    );
   }
   if (
     !academic.education.length &&

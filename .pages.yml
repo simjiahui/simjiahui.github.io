@@ -573,6 +573,24 @@ content:
             label: Show only in the CV
             type: boolean
             default: false
+      - name: languages
+        label: Languages (shown in the CV)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - name: name
+            label: Language
+            type: string
+            required: true
+            default: ""
+          - name: level
+            label: Level and test results
+            type: string
+            required: false
+            default: ""
       - name: publications
         label: Publications and talks
         type: object

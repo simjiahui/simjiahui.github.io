@@ -72,6 +72,10 @@ export const academicSchema = z
     experience: z
       .array(entry.extend({ cvOnly: z.boolean().default(false) }))
       .default([]),
+    // Shown in the CV only.
+    languages: z
+      .array(z.object({ name: z.string(), level: z.string().default("") }))
+      .default([]),
     publications: z.array(publicationSchema).default([]),
   })
   .superRefine((data, ctx) => {

@@ -40,11 +40,11 @@
       "cvOnly": true
     },
     {
-      "title": "G-RIPS Sendai 2025, Fujitsu team",
+      "title": "Research intern, G-RIPS Sendai 2025 (Fujitsu team)",
       "institution": "Tohoku University and Fujitsu Limited",
       "start": "June 2025",
       "end": "August 2025",
-      "description": "International team project on checking how reliable causal discovery results are.",
+      "description": "An internship organized by AIMR at Tohoku University and IPAM at UCLA. I worked in an international team on checking how reliable causal discovery results are.",
       "cvOnly": false
     },
     {
@@ -62,6 +62,32 @@
       "end": "August 2019, and August — October 2020",
       "description": "Taught physics to Form Four and Form Five students, and lower secondary subjects to Form One and Form Two students.",
       "cvOnly": true
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "level": "native or bilingual (TOEFL iBT: 117)"
+    },
+    {
+      "name": "Malay",
+      "level": "native or bilingual"
+    },
+    {
+      "name": "Japanese",
+      "level": "professional working proficiency (JLPT N2)"
+    },
+    {
+      "name": "Mandarin",
+      "level": "professional working proficiency"
+    },
+    {
+      "name": "Korean",
+      "level": "limited working proficiency (TOPIK Level 4)"
+    },
+    {
+      "name": "Cantonese",
+      "level": "limited working proficiency"
     }
   ],
   "publications": [
