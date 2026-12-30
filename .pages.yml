@@ -569,6 +569,10 @@ content:
             type: text
             required: false
             default: ""
+          - name: cvOnly
+            label: Show only in the CV
+            type: boolean
+            default: false
       - name: publications
         label: Publications and talks
         type: object

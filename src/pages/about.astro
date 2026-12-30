@@ -6,6 +6,7 @@ import PageHeading from "../components/PageHeading.astro";
 import { profile, academic } from "../data";
 import sharp from "sharp";
 const copy = siteContent.about;
+const experience = academic.experience.filter((entry) => !entry.cvOnly);
 // Gallery photos keep their own shape, so nobody's head gets cropped.
 const gallery = await Promise.all(
   profile.gallery.map(async (photo) => {
@@ -92,14 +93,14 @@ const gallery = await Promise.all(
             </p>
           )
         }{
-          academic.experience.length > 0 && (
+          experience.length > 0 && (
             <>
               <>
                 <h3>
                   <RichText text={copy.experienceHeading} />
                 </h3>
                 <ul class="timeline">
-                  {academic.experience.map((e) => (
+                  {experience.map((e) => (
                     <li>
                       <span class="meta">
                         {e.start} — {e.end}

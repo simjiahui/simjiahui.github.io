@@ -68,7 +68,10 @@ const entry = z.object({
 export const academicSchema = z
   .object({
     education: z.array(entry).default([]),
-    experience: z.array(entry).default([]),
+    // Entries marked cvOnly appear in the CV but not on the About page.
+    experience: z
+      .array(entry.extend({ cvOnly: z.boolean().default(false) }))
+      .default([]),
     publications: z.array(publicationSchema).default([]),
   })
   .superRefine((data, ctx) => {

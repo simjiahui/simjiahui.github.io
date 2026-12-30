@@ -28,35 +28,40 @@
       "institution": "Tohoku University",
       "start": "October 2025",
       "end": "Present",
-      "description": "Working on the SmartEnergy project (formerly SmartMobility)."
+      "description": "Working on the SmartEnergy project (formerly SmartMobility).",
+      "cvOnly": false
     },
     {
       "title": "High school tutor, Sanko Project",
       "institution": "Miyagi Prefectural Sendai Dai-san Senior High School",
       "start": "June 2024",
       "end": "January 2025, and June 2026 — Present",
-      "description": "Helping students present their science projects in English, with feedback on their language, scientific process, and presentation skills."
+      "description": "Helping students present their science projects in English, with feedback on their language, scientific process, and presentation skills.",
+      "cvOnly": true
     },
     {
       "title": "G-RIPS Sendai 2025, Fujitsu team",
       "institution": "Tohoku University and Fujitsu Limited",
       "start": "June 2025",
       "end": "August 2025",
-      "description": "International team project on checking how reliable causal discovery results are."
+      "description": "International team project on checking how reliable causal discovery results are.",
+      "cvOnly": false
     },
     {
       "title": "Head of Questions & Testing, USM Math Quiz 2022",
       "institution": "Universiti Sains Malaysia",
       "start": "March 2022",
       "end": "November 2022",
-      "description": "Led the team that wrote the quiz questions. I was also on the questions committee for the 2021 quiz."
+      "description": "Led the team that wrote the quiz questions. I was also on the questions committee for the 2021 quiz.",
+      "cvOnly": true
     },
     {
       "title": "Secondary school teacher",
       "institution": "SMK St Michael Ipoh, Malaysia",
       "start": "January 2019",
       "end": "August 2019, and August — October 2020",
-      "description": "Taught physics to Form Four and Form Five students, and lower secondary subjects to Form One and Form Two students."
+      "description": "Taught physics to Form Four and Form Five students, and lower secondary subjects to Form One and Form Two students.",
+      "cvOnly": true
     }
   ],
   "publications": [
