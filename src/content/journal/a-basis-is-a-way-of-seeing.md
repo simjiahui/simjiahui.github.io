@@ -56,7 +56,7 @@ $$
 
 It’s the same step with a different sign. But I have to flip that sign in my head on every beat, which is why I’d much rather copy the person next to me.
 
-It’s easy to forget this in ℝ², because ℝ² comes with a standard basis. Most vector spaces don’t. The solutions of y″ = −y form a two-dimensional space, and nothing about it tells you whether to use cos x and sin x, or, if you allow complex coefficients, $e^{ix}$ and $e^{-ix}$. You have to pick.
+It’s easy to forget that you’re choosing a basis in ℝ², because ℝ² comes with a standard basis. Most vector spaces don’t. The solutions of y″ = −y form a two-dimensional space, and nothing about it tells you whether to use cos x and sin x, or, if you allow complex coefficients, $e^{ix}$ and $e^{-ix}$. You have to pick.
 
 ## Why bother changing basis?
 
