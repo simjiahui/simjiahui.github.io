@@ -10,11 +10,11 @@ sample: false
 draft: true
 ---
 
-People sometimes tell me that pure math is useless. I’ve never really agreed, because I keep finding it in things that have nothing to do with math, and connecting the dots is actually pretty fun. So this is an essay about linear algebra, and it starts with a dance.
+People sometimes tell me that pure math is useless. I’ve never really agreed, because I keep finding it in things that have nothing to do with math, and connecting the dots is actually pretty fun. I even made [an app](https://folk-dance-synchronization-lab.streamlit.app/) about how folk dancers fall into step with each other. So this is an essay about linear algebra, and it starts with a dance.
 
-Imagine you’ve been pulled into a folk dance. Twenty people are holding hands in a circle, the music is already going, and you don’t know the steps. So you stare at the feet of the person next to you. Step, step, hop, heel-click. By the time you’ve copied one move, everyone is two moves ahead. As far as you can tell, this dance is made entirely of feet.
+I’ve been folk dancing for a few years now. On my first day, they put me between two senior dancers. When we moved to the right, I copied the person on my right, and when we moved to the left, I copied the person on my left. Step, step, hop, heel-click. As far as I could tell, the dance was made entirely of feet. Luckily, a lot of the moves repeat, so I managed to get the hang of it.
 
-Later you go up to the balcony to catch your breath, and they play the same dance again. From up there you can barely see anyone’s feet. What you see is a circle. It turns to the left, closes in towards the middle, opens out, and turns again. That’s the whole dance, over and over.
+Now imagine watching the same dance from a balcony. From up there you can barely see anyone’s feet. What you see is a circle. It turns to the left, closes in towards the middle, opens out, and turns again. That’s the whole dance, over and over.
 
 It’s the same dance, but you’d never have guessed that from downstairs.
 
@@ -47,6 +47,14 @@ P = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}, \qquad [v]_E = P\,[v]_B, \qqu
 $$
 
 Multiplying by P doesn’t move v. It only rewrites the coordinates of v in B as its coordinates in E.
+
+I run into a change of basis at dance practice, too. We’re given videos to learn from at home, but the dancers in them look mirrored to me. Say a step is a vector (x, y), where x is how far I move to my right and y is how far I move forward. In the video, my right is on the left, so it’s as if the video uses the basis (−1, 0) and (0, 1):
+
+$$
+P = \begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}, \qquad P^{-1} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} -x \\ y \end{pmatrix}
+$$
+
+It’s the same step with a different sign. But I have to flip that sign in my head on every beat, which is why I’d much rather copy the person next to me.
 
 It’s easy to forget this in ℝ², because ℝ² comes with a standard basis. Most vector spaces don’t. The solutions of y″ = −y form a two-dimensional space, and nothing about it tells you whether to use cos x and sin x, or, if you allow complex coefficients, $e^{ix}$ and $e^{-ix}$. You have to pick.
 
@@ -124,3 +132,7 @@ $$
 The list spans V exactly when T is surjective, so every vector has at least one set of coordinates. It’s linearly independent exactly when T is injective, so every vector has at most one. A basis is a list for which T is both, which makes it an isomorphism. Choosing a basis *is* choosing a way to identify V with ℝⁿ, and the coordinates of v are just T⁻¹(v).
 
 This is where math has it better than a real dance, where going up to the balcony means losing sight of the feet. In math, every basis shows you the whole dance. They only differ in what’s easy to see.
+
+I still switch between views when I learn a dance. If the moves repeat, I copy the person next to me. But some dances have no repeats at all, and every figure is new. By the time I’ve copied one, it’s gone. For those, I go back to the videos.
+
+Math is everywhere!!
