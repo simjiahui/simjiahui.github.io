@@ -267,7 +267,7 @@
     "heading": {
       "eyebrow": "04 / The journal",
       "title": "Journal",
-      "description": "Notes on research, math, travel, and everyday life."
+      "description": "Notes and thoughts on math, grad school, travel, and everyday life."
     },
     "articlesLabel": "Journal articles",
     "categoryLabel": "Browse by category",
@@ -304,7 +304,7 @@
     },
     "rss": {
       "title": "Jia Hui Sim · Journal",
-      "description": "Notes on research, math, travel, and everyday life.",
+      "description": "Notes and thoughts on math, grad school, travel, and everyday life.",
       "samplePrefix": "[Sample article] "
     }
   },
