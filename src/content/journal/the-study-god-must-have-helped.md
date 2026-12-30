@@ -22,7 +22,7 @@ I was very happy, and also a bit confused. Who solved that?
 
 I asked other grad students about this, in math, engineering and physics. So many of them had also gotten assignment answers in their dreams!
 
-People have been asking students this question for a long time. [In 1892](https://www.americanscientist.org/article/e-pluribus-confusion), a researcher asked 186 college students whether they had ever solved a problem in a dream, and about a third said yes. A century later, the psychologist Deirdre Barrett had [students think about a problem of their choice](https://asdreams.org/journal/articles/barrett3-2.htm) before bed every night for a week. About half of them dreamed about it, and [about a quarter](https://www.livescience.com/8373-dream-real-reasons-revealed.html) had a dream with an answer in it.
+People have been asking students this question for a long time. [In 1892](https://www.americanscientist.org/article/e-pluribus-confusion), a researcher asked 186 college students whether they had ever solved a problem in a dream, and about a third said yes. A century later, the psychologist Deirdre Barrett had [students think about a problem of their choice](https://asdreams.org/journal/articles/barrett3-2.htm) before bed every night for a week. About half of them dreamed about it, and [about a third](https://asdreams.org/journal/articles/barrett3-2.htm) had a dream with an answer in it.
 
 I don’t do problem sets anymore, but I still get research ideas this way. The dreams are very rare, though. These days it’s mostly from shower thoughts.
 
