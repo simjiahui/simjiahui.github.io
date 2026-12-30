@@ -108,8 +108,6 @@ const contentShape = z.strictObject({
     nameParagraph: z.string(),
     journeyHeading: z.string(),
     journeyParagraph: z.string(),
-    mathHeading: z.string(),
-    mathParagraph: z.string(),
     educationHeading: z.string(),
     educationEmpty: z.string(),
     experienceHeading: z.string(),
