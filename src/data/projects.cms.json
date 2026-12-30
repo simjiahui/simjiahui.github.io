@@ -55,7 +55,7 @@
       ],
       "repository": "https://github.com/simjiahui/folk-dance-synchronization-lab",
       "demo": "https://folk-dance-synchronization-lab.streamlit.app/",
-      "image": "/images/folk-dance-sync-lab.png",
+      "image": "/images/folk-dance-sync-lab.svg",
       "publication": "",
       "themes": [
         "dynamics",
