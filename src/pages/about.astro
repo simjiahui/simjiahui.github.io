@@ -55,7 +55,7 @@ const gallery = await Promise.all(
         </div><p class="meta">{profile.location}</p>
       </div><div class="about-copy">
         <p class="eyebrow"><RichText text={copy.greeting} /></p><h2>
-          {profile.name}<span class="pink"
+          {plain(copy.greetingName)}<span class="pink"
             >{siteContent.shared.headingPunctuation}</span
           >
         </h2>{
@@ -72,6 +72,8 @@ const gallery = await Promise.all(
           <RichText text={copy.nameParagraph} />
         </p><h3><RichText text={copy.journeyHeading} /></h3><p>
           <RichText text={copy.journeyParagraph} />
+        </p><h3><RichText text={copy.mathHeading} /></h3><p>
+          <RichText text={copy.mathParagraph} />
         </p><h3><RichText text={copy.educationHeading} /></h3>{
           academic.education.length ? (
             <ul class="timeline">

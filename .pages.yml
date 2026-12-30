@@ -239,6 +239,12 @@ content:
             label: Greeting
             type: string
             required: true
+          - name: greetingName
+            label: Greeting Name
+            type: text
+            required: true
+            description: Enter real line breaks for new lines and *single asterisks* for italics. Keep
+              {placeholders} unchanged. Do not paste HTML.
           - name: namePlaceholder
             label: Name Placeholder
             type: text
@@ -265,6 +271,18 @@ content:
               {placeholders} unchanged. Do not paste HTML.
           - name: journeyParagraph
             label: Journey Paragraph
+            type: text
+            required: true
+            description: Enter real line breaks for new lines and *single asterisks* for italics. Keep
+              {placeholders} unchanged. Do not paste HTML.
+          - name: mathHeading
+            label: Math Heading
+            type: text
+            required: true
+            description: Enter real line breaks for new lines and *single asterisks* for italics. Keep
+              {placeholders} unchanged. Do not paste HTML.
+          - name: mathParagraph
+            label: Math Paragraph
             type: text
             required: true
             description: Enter real line breaks for new lines and *single asterisks* for italics. Keep
