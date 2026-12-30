@@ -1,6 +1,6 @@
 ---
 title: "What is a PhD worth?"
-description: "On what the same degree is worth in different countries, and whether I’d go home to Malaysia."
+description: "On what the same degree is worth in different countries."
 date: 2027-04-12
 category: Thoughts
 tags: [PhD, academia, Malaysia, essay]
