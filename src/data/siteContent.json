@@ -284,6 +284,10 @@
       {
         "value": "Life & Other Things",
         "label": "Life & Other Things"
+      },
+      {
+        "value": "Thoughts",
+        "label": "Thoughts"
       }
     ],
     "one": "{count} article",

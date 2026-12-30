@@ -11,6 +11,7 @@ const journal = defineCollection({
       "Conferences & Travel",
       "Mathematics",
       "Life & Other Things",
+      "Thoughts",
     ]),
     tags: z.array(z.string()).default([]),
     cover: z.string().optional(),

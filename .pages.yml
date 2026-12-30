@@ -826,6 +826,7 @@ content:
             - Conferences & Travel
             - Mathematics
             - Life & Other Things
+            - Thoughts
           multiple: false
         default: Life & Other Things
       - name: tags

@@ -237,6 +237,7 @@ test("journal controls retain Markdown frontmatter/body and safe publication def
     "Conferences & Travel",
     "Mathematics",
     "Life & Other Things",
+    "Thoughts",
   ]);
   const heading = "Questions about\n*learning and dynamics.*";
   assert.deepEqual(parseCopy(JSON.parse(JSON.stringify({ heading })).heading), [

@@ -255,6 +255,7 @@ const contentShape = z.strictObject({
           "Conferences & Travel",
           "Mathematics",
           "Life & Other Things",
+          "Thoughts",
         ]),
         label: z.string(),
       }),
@@ -383,12 +384,12 @@ export const siteContentSchema = contentShape.superRefine((content, ctx) => {
   const categories = content.journal.categories.map(
     (category) => category.value,
   );
-  if (categories.length !== 3 || new Set(categories).size !== 3)
+  if (categories.length !== 4 || new Set(categories).size !== 4)
     ctx.addIssue({
       code: "custom",
       path: ["journal", "categories"],
       message:
-        "Keep each of the three category values once; edit their labels instead.",
+        "Keep each of the four category values once; edit their labels instead.",
     });
 });
 export const siteContent = siteContentSchema.parse(rawContent);
