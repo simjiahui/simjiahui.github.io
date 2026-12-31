@@ -1,0 +1,53 @@
+---
+import { getCollection } from "astro:content";
+import type { CollectionEntry } from "astro:content";
+import { profile } from "../../data";
+import { siteContent, plain } from "../../data/siteContent";
+import { journalPages } from "../../lib/journal-pages";
+import "@fontsource/cormorant-garamond/latin-500.css";
+import "@fontsource/figtree/latin-400.css";
+import "@fontsource/figtree/latin-400-italic.css";
+import "@fontsource/figtree/latin-600.css";
+import "@fontsource/lora/latin-400.css";
+import "@fontsource/lora/latin-400-italic.css";
+import "@fontsource/lora/latin-600.css";
+import "@fontsource/lora/latin-700.css";
+export async function getStaticPaths() {
+  const posts = await getCollection(
+    "journal",
+    ({ id, data }) => !data.draft && journalPages.has(id),
+  );
+  return posts.map((post) => ({ params: { page: post.id }, props: { post } }));
+}
+interface Props {
+  post: CollectionEntry<"journal">;
+}
+const { post } = Astro.props;
+const { title, description } = post.data;
+const pageTitle = `${title} · ${profile.siteTitle}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0B1424" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL("/images/og.png", Astro.site)} />
+    <meta
+      property="og:image:alt"
+      content={plain(siteContent.shared.socialImageAlt)}
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body set:html={journalPages.get(post.id)} />
+</html>

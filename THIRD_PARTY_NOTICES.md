@@ -13,6 +13,7 @@ This project uses open-source software. Exact resolved versions and the full dep
 | Zod                                           | MIT         | Structured content validation                   |
 | Cormorant Garamond                            | SIL OFL 1.1 | Editorial headings                              |
 | DM Sans                                       | SIL OFL 1.1 | Body text                                       |
+| Lora, Figtree                                 | SIL OFL 1.1 | Fonts for journal posts with their own design   |
 | Fontsource packaging                          | MIT         | Self-hosted font distribution; fonts retain OFL |
 | TypeScript                                    | Apache-2.0  | Static analysis                                 |
 | Playwright                                    | Apache-2.0  | Browser verification                            |

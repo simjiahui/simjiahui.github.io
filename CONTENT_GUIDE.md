@@ -247,6 +247,7 @@ Use your real publication date. Choose exactly one category: **Conferences & Tra
 - Change it to `false` when ready. Future dates are not a scheduling system: a non-draft post is immediately visible after deployment.
 - Mark fictional or demonstration posts with `sample: true`. The two included articles are explicitly labeled samples; delete them when no longer needed.
 - `cover` and `coverAlt` can be omitted together. A cover that also appears as a picture in the post is used for the Journal page preview only, so it is not shown twice. For images, upload small optimized WebP/JPEG files to `public/images/`. Paths omit `public`: `/images/my-cover.webp`.
+- A post can have its own page design: put an HTML file with the same name in `src/content/journal-pages/`. The Markdown file still supplies the title, summary, date, cover and Draft switch, but its text is not shown.
 - New posts are listed and added to RSS automatically. Rename a post file only if you also intend to change its URL and update old links.
 
 ## 4. Feature a GitHub project

@@ -33,6 +33,8 @@
     "@astrojs/sitemap": "^3.7.4",
     "@fontsource/cormorant-garamond": "^5.2.8",
     "@fontsource/dm-sans": "^5.2.8",
+    "@fontsource/figtree": "^6.0.1",
+    "@fontsource/lora": "^6.0.2",
     "astro": "^7.4.4",
     "astronomy-engine": "2.1.19",
     "katex": "^0.19.1",

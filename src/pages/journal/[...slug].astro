@@ -5,8 +5,12 @@ import { siteContent, plain } from "../../data/siteContent";
 import type { CollectionEntry } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import { formatDate } from "../../data";
+import { journalPages } from "../../lib/journal-pages";
 export async function getStaticPaths() {
-  const posts = await getCollection("journal", ({ data }) => !data.draft);
+  const posts = await getCollection(
+    "journal",
+    ({ id, data }) => !data.draft && !journalPages.has(id),
+  );
   return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
 interface Props {
