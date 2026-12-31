@@ -12,11 +12,11 @@ draft: false
 
 On 10 July, I gave a short 15-minute talk at the mid-term presentation of G-RIPS Sendai 2026. I was a participant last year, so it was really nice to be back!
 
-## My talk
+G-RIPS stands for Graduate-level Research in Industrial Projects for Students. It’s a summer internship program in Sendai, where graduate students from Japan and the US work together in small teams on research problems from companies, like Fujitsu. It’s organized by Tohoku University, together with the Institute for Pure and Applied Mathematics (IPAM) at UCLA.
+
+## The mid-term presentation
 
 I introduced myself and talked about my Fujitsu team’s project from last year, which was about how far we can trust causal discovery results. You can read more about it on my [Projects page](/projects/).
-
-## This year’s teams
 
 I also got to hear about this year’s teams’ progress, since they were halfway into their projects at that point. They were working on really interesting problems!
 

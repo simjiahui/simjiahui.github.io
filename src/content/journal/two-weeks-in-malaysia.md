@@ -38,13 +38,15 @@ And if you can’t choose between coffee and tea, get a cham, which is both mixe
 
 It was also kinda weird being home. Like, I’m home, but I’m not, since I’ve gotten used to life in Japan. It was back to using cars instead of public transport. There’s no bowing, but the people are friendlier. And spicy food is actually spicy, haha.
 
+It feels nice to be taken care of again, though, like getting to eat home-cooked meals by my mom, or driving to get coffee with my sister.
+
+I wonder if it’s a universal experience for people who work or study abroad long term, where home is home, but not really. You get to see your own country from a different perspective, both the good and the bad.
+
 ## Catching up with everyone
 
 I also got to meet my cousins and friends! It was so nice catching up, since I only go home once a year now.
 
-## “So what do PhD students actually do?”
-
-No one in my family is in academia, so I got this question a lot. I also attempted to explain [reservoir computing](/research/), but only two people in my family really understood 😭
+No one in my family is in academia, so I got asked “So what do PhD students actually do?” a lot. I also attempted to explain [reservoir computing](/research/), but only two people in my family really understood 😭
 
 ## Working from home (literally)
 

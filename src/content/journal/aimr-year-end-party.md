@@ -20,4 +20,8 @@ There was even a wine list. It had 22 wines, from sparkling to white to red, wit
 
 ![Printed list of wines with their year, grape, region, and recommended cheeses](/images/aimr-party-wine-list.jpg)
 
+Some of the professors played the piano, and we got to enjoy some lovely pieces.
+
+I had so much fun catching up with everyone, and I was happy to hear that they all had a fruitful 2026.
+
 You can also see [AIMR’s post about the party on Facebook](https://www.facebook.com/share/p/1DBwaxUiMG/).

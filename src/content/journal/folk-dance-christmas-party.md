@@ -26,4 +26,4 @@ The other one was a Ukrainian dance with lots of ballet elements, like spotting 
 
 The party isn’t only for current members. Our alumni come back too, including people in their 70s! We all dance and celebrate together, and there are also gift exchanges and song requests.
 
-It’s amazing how the alumni can still remember the choreo to complicated folk dances.
+It’s amazing how the alumni can still remember the choreo to complicated folk dances, and how energetic they still are! Hopefully future me will keep dancing too, and I’ll have youthful knees well into the future.
