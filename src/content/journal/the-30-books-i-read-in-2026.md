@@ -1,6 +1,6 @@
 ---
 title: "The 30 books I read in 2026"
-description: "I loved ten, liked ten, and didn’t get along with the other ten."
+description: "Achieved my yearly reading goal! And I have some thoughts."
 date: 2027-01-06
 category: Life & Other Things
 tags: [books]
