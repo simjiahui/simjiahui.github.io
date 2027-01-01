@@ -1,7 +1,7 @@
 ---
 title: "The study god must have helped"
 description: "On solving math problems in dreams, and praying to the god of literature."
-date: 2027-05-29
+date: 2027-05-14
 category: Thoughts
 tags: [dreams, university, religion]
 cover: /images/the-study-god-must-have-helped.svg
