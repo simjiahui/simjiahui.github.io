@@ -1,13 +1,13 @@
 ---
 title: "Who’s pulling the line?"
 description: "On Bulgarian belt dances, and the math of who should stand where."
-date: 2027-02-08
+date: 2026-11-06
 category: Mathematics
 tags: [folk dance, synchronization, Kuramoto model]
 cover: /images/whos-pulling-the-line.svg
 coverAlt: "Drawing of nine folk dancers in a line holding each other’s belts, with a pink dancer at one end waving a handkerchief"
 sample: false
-draft: true
+draft: false
 ---
 
 When I was new to folk dancing, my favorite place to be was the middle of a Bulgarian belt dance.
