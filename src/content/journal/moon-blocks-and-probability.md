@@ -83,7 +83,7 @@ What if you just kept going until you got your three? On average, it would take 
 
 But if you keep going for long enough, you are certain to get your three yeses in the end, whatever you asked. Then the answer doesn’t tell you anything. Statisticians have the same problem with people who rerun an experiment until it gives them the result they wanted.
 
-The temple has already thought of this. You’re [not supposed to keep dropping the blocks](https://uptogo.com.tw/?p=1717068) until you get a yes, because it’s disrespectful to the god. If the answers aren’t coming, you stop and think about whether you asked a clear question.
+The temple has already thought of this. You’re [not supposed to keep dropping the blocks](https://uptogo.com.tw/?p=1717068) until you get a yes. If the answers aren’t coming, you stop and think about whether you asked a clear question.
 
 ## So why was the god laughing?
 
